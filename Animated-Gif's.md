@@ -12,5 +12,5 @@
 ![](https://media.giphy.com/media/3ohhwx6Sgo2fbcXyOk/giphy.gif)
 
 
-[>>>>>>>>>>>>>>>>>>>>>>>>>>>> CONTINUE TO ARTSTATION](https://www.artstation.com/estebanmi)
+[>>>>>>>>>>>>>>>>>>>>>>>>>>> CONTINUE TO ARTSTATION](https://www.artstation.com/estebanmi)
 
